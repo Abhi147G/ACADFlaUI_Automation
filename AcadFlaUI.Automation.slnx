@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Acad.Automation.Core/Acad.Automation.Core.csproj" />
+    <Project Path="src/Acad.Automation.Screens/Acad.Automation.Screens.csproj" />
+    <Project Path="src/Acad.Automation.Workflows/Acad.Automation.Workflows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Acad.Automation.Tests/Acad.Automation.Tests.csproj" />
+  </Folder>
+</Solution>
